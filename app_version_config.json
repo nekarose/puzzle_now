@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.8.0",
+  "latest_version": "2.9.0",
   "min_supported_version": "1.0.0",
-  "update_message": "돌파 아이콘·테두리가 생기고, 모든 스테이지에서 고래·거북·불가사리를 만나요.",
-  "update_message_en": "New breakthrough icons and frames, and the whale, turtle and starfish in every stage.",
-  "update_message_ja": "突破アイコンとフレームが登場、すべてのステージでクジラ・カメ・ヒトデに会えます。",
-  "update_message_zh": "新增突破頭像與外框，每一關都能遇見鯨魚、海龜和海星。",
+  "update_message": "크리스마스 그림·캐럴·출석 아이콘, 대전 먹물 공격, 700스테이지가 생겼어요.",
+  "update_message_en": "Christmas pictures, carols and a check-in icon, ink attacks in battle, and stages up to 700.",
+  "update_message_ja": "クリスマスの絵・キャロル・出席アイコン、対戦のスミ攻撃、ステージ700まで登場。",
+  "update_message_zh": "新增聖誕圖片、聖誕歌曲與出席頭像、對戰墨汁攻擊，並開放到第 700 關。",
   "ios_store_url": "https://apps.apple.com/kr/app/id6797112599",
   "android_store_url": "market://details?id=com.nekarose.photo_puzzle_game"
 }
