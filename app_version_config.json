@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.9.0",
+  "latest_version": "2.9.1",
   "min_supported_version": "1.0.0",
-  "update_message": "크리스마스 그림·캐럴·출석 아이콘, 대전 먹물 공격, 700스테이지가 생겼어요.",
-  "update_message_en": "Christmas pictures, carols and a check-in icon, ink attacks in battle, and stages up to 700.",
-  "update_message_ja": "クリスマスの絵・キャロル・出席アイコン、対戦のスミ攻撃、ステージ700まで登場。",
-  "update_message_zh": "新增聖誕圖片、聖誕歌曲與出席頭像、對戰墨汁攻擊，並開放到第 700 關。",
+  "update_message": "크리스마스 그림 54장이 더 생기고, 판이 조금 더 쉬워졌어요.",
+  "update_message_en": "54 more Christmas pictures, and boards are a little easier.",
+  "update_message_ja": "クリスマスの絵が54枚増え、盤面が少し遊びやすくなりました。",
+  "update_message_zh": "新增 54 張聖誕圖片，盤面也更容易一些。",
   "ios_store_url": "https://apps.apple.com/kr/app/id6797112599",
   "android_store_url": "market://details?id=com.nekarose.photo_puzzle_game"
 }
