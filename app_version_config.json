@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.11.0",
+  "latest_version": "2.11.1",
   "min_supported_version": "1.0.0",
-  "update_message": "대전 순위표와 월간 순위표가 생겼어요.",
-  "update_message_en": "Battle rankings and monthly boards are here.",
-  "update_message_ja": "対戦ランキングと月間ランキングが登場しました。",
-  "update_message_zh": "對戰排行與月榜登場。",
+  "update_message": "대전 순위표가 열리지 않던 문제를 고쳤어요.",
+  "update_message_en": "Fixed the Battle leaderboard not loading.",
+  "update_message_ja": "対戦ランキングが開かない問題を直しました。",
+  "update_message_zh": "修正對戰排行無法開啟的問題。",
   "ios_store_url": "https://apps.apple.com/kr/app/id6797112599",
   "android_store_url": "market://details?id=com.nekarose.photo_puzzle_game"
 }
