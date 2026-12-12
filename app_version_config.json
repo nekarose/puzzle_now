@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.10.0",
+  "latest_version": "2.11.0",
   "min_supported_version": "1.0.0",
-  "update_message": "4인 대전이 열리고, 크리스마스 그림이 두 배로, 750스테이지까지 생겼어요.",
-  "update_message_en": "4-player battles, twice the Christmas pictures, and stages up to 750.",
-  "update_message_ja": "4人対戦がスタート、クリスマスの絵が2倍に、ステージ750まで増えました。",
-  "update_message_zh": "4 人對戰登場，聖誕圖片加倍，關卡增加到第 750 關。",
+  "update_message": "대전 순위표와 월간 순위표가 생겼어요.",
+  "update_message_en": "Battle rankings and monthly boards are here.",
+  "update_message_ja": "対戦ランキングと月間ランキングが登場しました。",
+  "update_message_zh": "對戰排行與月榜登場。",
   "ios_store_url": "https://apps.apple.com/kr/app/id6797112599",
   "android_store_url": "market://details?id=com.nekarose.photo_puzzle_game"
 }
