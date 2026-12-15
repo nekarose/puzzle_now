@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.12.0",
+  "latest_version": "2.13.0",
   "min_supported_version": "1.0.0",
-  "update_message": "크리스마스 첫 화면과 새 홈 버튼, 순위표의 내 순위 카드가 들어왔어요.",
-  "update_message_en": "A Christmas opening scene, new home buttons, and your rank always in view.",
-  "update_message_ja": "クリスマスの起動画面、新しいホームボタン、いつでも見える自分の順位が加わりました。",
-  "update_message_zh": "新增聖誕開場畫面、全新首頁按鈕，以及隨時看得到的自己名次。",
+  "update_message": "첫 그림을 한 번에 완성해 보세요! 첫판에서 화살표를 따라 한 조각만 옮기면 돼요.",
+  "update_message_en": "Finish your first picture in one move! Just follow the arrow and slide one piece.",
+  "update_message_ja": "最初の絵は一手で完成！矢印に沿ってピースを1つ動かすだけです。",
+  "update_message_zh": "一步就能完成第一幅圖！跟著箭頭移動一塊拼圖就好。",
   "ios_store_url": "https://apps.apple.com/kr/app/id6797112599",
   "android_store_url": "market://details?id=com.nekarose.photo_puzzle_game"
 }
